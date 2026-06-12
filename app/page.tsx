@@ -74,7 +74,7 @@ export default function Home() {
           </div>
           <div className="mt-12 text-center">
             <button className="px-8 py-3 bg-white border border-nordic/10 hover:border-mosque hover:text-mosque text-nordic font-medium rounded-lg transition-all hover:shadow-md">
-              Load more properties
+              Cargar más Propiedades
             </button>
           </div>
         </section>
